@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NewShot">
+  <title>NewShot</title>
+  <defs>
+    <linearGradient id="tile" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2EFFF"/>
+      <stop offset="43%" stop-color="#FCFDFF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8B1F4"/>
+      <stop offset="50%" stop-color="#E7EAF2"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5145AE"/>
+      <stop offset="100%" stop-color="#7263CD"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5144B8"/>
+      <stop offset="60%" stop-color="#8277EA"/>
+      <stop offset="100%" stop-color="#AAA0FF"/>
+    </linearGradient>
+    <linearGradient id="back" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B9AEC"/>
+      <stop offset="100%" stop-color="#ECE6FF"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6957D7"/>
+      <stop offset="100%" stop-color="#A8C9FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="5" width="56" height="56" rx="14" fill="#5145AE" opacity=".14"/>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#tile)" stroke="url(#rim)" stroke-width=".7"/>
+  <path d="M 18 12.5 H 15.5 Q 12.5 12.5 12.5 15.5 V 18 M 46 12.5 H 48.5 Q 51.5 12.5 51.5 15.5 V 18 M 12.5 46 V 48.5 Q 12.5 51.5 15.5 51.5 H 18 M 46 51.5 H 48.5 Q 51.5 51.5 51.5 48.5 V 46" fill="none" stroke="url(#frame)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="rotate(-12 32 32)">
+    <rect x="26" y="19" width="20" height="17" rx="4" fill="url(#back)" stroke="#FFFFFF" stroke-opacity=".85" stroke-width=".6"/>
+    <rect x="21" y="23" width="20" height="17" rx="4" fill="url(#mid)" opacity=".78"/>
+    <rect x="17" y="27" width="23" height="17" rx="4" fill="url(#front)" stroke="#FFFFFF" stroke-opacity=".72" stroke-width=".6"/>
+  </g>
+</svg>
