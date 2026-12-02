@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>NewShot — This project has moved</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F7F8FC;
+      --surface: #FFFFFF;
+      --ink: #202331;
+      --muted: #5D6476;
+      --accent: #5145AE;
+      --border: #D9DCE6;
+      --shadow: rgba(23, 25, 34, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171922;
+        --surface: #222532;
+        --ink: #F4F5FA;
+        --muted: #B5B9C9;
+        --accent: #AAA0FF;
+        --border: #434858;
+        --shadow: rgba(0, 0, 0, 0.42);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(700px 520px at 8% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 68%),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      padding: 40px 36px;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: var(--surface);
+      box-shadow: 0 24px 70px var(--shadow);
+      text-align: center;
+    }
+    .mark {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 22px;
+      display: block;
+      border-radius: 16px;
+      box-shadow: 0 12px 28px rgba(81, 69, 174, 0.28);
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 7vw, 2.8rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+    p {
+      margin: 0 auto;
+      max-width: 400px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 26px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 650;
+      box-shadow: 0 12px 28px rgba(81, 69, 174, 0.24);
+    }
+    @media (prefers-color-scheme: dark) {
+      .button { color: #171922; }
+    }
+    .url {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .url code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--accent);
+    }
+    @media (max-width: 420px) {
+      main { padding: 32px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="mark" src="../favicon.svg" width="64" height="64" alt="">
+    <p class="eyebrow">NewShot · Beyond a screenshot</p>
+    <h1>This project has moved</h1>
+    <p>The old address now belongs to NewShot. Taking you to the new site; if nothing happens, use the button below.</p>
+    <a class="button" href="https://blackkcold.github.io/newshot/en/">Go to NewShot</a>
+    <p class="url"><code>blackkcold.github.io/newshot</code></p>
+  </main>
+  <script>
+    (function () {
+      var path = location.pathname.replace(/^\/snapocr/, "") || "/en/";
+      var target = "https://blackkcold.github.io/newshot" + path + location.search + location.hash;
+      setTimeout(function () { location.replace(target); }, 1600);
+    }());
+  </script>
+</body>
+</html>
